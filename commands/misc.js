@@ -1,22 +1,19 @@
 /**
-========================================================
-      █▄▀ █ █▄ █ ▄▀     █▄ ▄█ █▀▄
-      █ █ █ █ ▀█ ▀▄█ ▀▀ █ ▀ █ █▄▀
-========================================================
- Copyright (C) 2022.                                                                                        
- Licensed under the  GPL-3.0 License;                                                      
- You may not use this file except in compliance with the License.    
- It is supplied in the hope that it may be useful                                     
- * @project_name : KING-MD                                                                    
- * @author : naveeddogar <https://github.com/naveeddogar>   
- * @description : KING-MD ,A Multi-functional whatsapp bot.       
- * @version 1.0.1                                                                                             
- ========================================================
- **/
+//---------------------------------------------------------------------------
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+╔══╗░░░╔══╗░╔═════════╗░╔═════════╗░╔══╗   ╔══╗   ╔══╗ ╔═════╗                  
+║██║░░░║██║░║█████████║░║█████████║░║██║░░░███╗░░░███╗██████╗░ 
+║██║░░░║██║░║██║░░░║██║░║█░░░░░░░░░░░   ░░░████╗░████║██╔══██╗                                                 
+║█████████║░║█████████║░░║████████║░║██║░░░██╔████╔██║██║░░██║                               
+║██║    ║██║░║██║░░░║██║ ░░░░░░░░░█║░║██║░░░██║╚██╔╝██║██║░░██║                     
+║██║░░░║██║░║██║░░░║██║░║█████████║░║██║░░░██║░╚═╝░██║██████╔╝                                                 
+╚══╝░░░╚══╝░╚══╝░░░╚══╝░╚════════╝░ ╚══╝░░░╚═╝░░░░░╚═╝╚═════╝░
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  
+--------------------------------------------------------------------------
+**/
 
  const { tlang, getAdmin, prefix, Config, sck, fetchJson, runtime,cmd,getBuffer } = require('../lib')
  let { dBinary, eBinary } = require("../lib/binary");
-const config = require('../config.js');
 const { Sticker, createSticker, StickerTypes } = require("wa-sticker-formatter");
  const fs = require('fs')
  const axios = require('axios')
@@ -24,7 +21,7 @@ const { Sticker, createSticker, StickerTypes } = require("wa-sticker-formatter")
  cmd({
     pattern: "setwelcome",
     desc: "sets welcome message in specific group.",
-    category: "core",
+    category: "misc",
 },
 async(Void, citel, text,{ isCreator }) => {
     if (!isCreator) return citel.reply(tlang().owner)
@@ -43,7 +40,7 @@ async(Void, citel, text,{ isCreator }) => {
 cmd({
     pattern: "setgoodbye",
     desc: "sets goodbye message in specific group.",
-    category: "core",
+    category: "misc",
 },
 async(Void, citel, text,{ isCreator }) => {
     if (!isCreator) return citel.reply(tlang().owner)
@@ -65,8 +62,8 @@ async(Void, citel, text,{ isCreator }) => {
              filename: __filename,
          },
          async(Void, citel, text) => {
-let a = await getBuffer(`https://api.lolhuman.xyz/api/attp?apikey=GataDios&text=${text}`)
- return citel.reply(a,{packname:'King-Md',author:'Naveed'},"sticker") 
+let a = await getBuffer(`https://citel-x.herokuapp.com/attp/${text}`)
+ return citel.reply(a,{packname:'Secktor',author:'ATTP'},"sticker") 
          }
      )
  cmd({
@@ -76,8 +73,8 @@ let a = await getBuffer(`https://api.lolhuman.xyz/api/attp?apikey=GataDios&text=
              filename: __filename,
          },
          async(Void, citel, text) => {
-let a = await getBuffer(`https://api.lolhuman.xyz/api/ttp?apikey=GataDios&text=${text}`)
- return citel.reply(a,{packname:'King-Md',author:'Naveed'},"sticker") 
+let a = await getBuffer(`https://citel-x.herokuapp.com/ttp/${text}`)
+ return citel.reply(a,{packname:'Secktor',author:'TTP'},"sticker") 
          }
      )
      //---------------------------------------------------------------------------
@@ -161,12 +158,12 @@ let a = await getBuffer(`https://api.lolhuman.xyz/api/ttp?apikey=GataDios&text=$
              pattern: "uptime",
              alias: ["runtime"],
              desc: "Tells runtime/uptime of bot.",
-             category: "core",
+             category: "misc",
              filename: __filename,
          },
          async(Void, citel, text) => {
              const upt = runtime(process.uptime())
-             return citel.reply(`Uptime of King-Md: ${upt}`)
+             return citel.reply(`Uptime of ${tlang().title}: ${upt}`)
          }
      )
      //---------------------------------------------------------------------------
@@ -277,27 +274,16 @@ let a = await getBuffer(`https://api.lolhuman.xyz/api/ttp?apikey=GataDios&text=$
              filename: __filename,
          },
          async(Void, citel, text,{ isCreator }) => {
-             if (!text) return citel.reply(`Example : ${prefix}emix 😅,😘`);
-const { Sticker, createSticker, StickerTypes } = require("wa-sticker-formatter");
-             let emoji1 = text.split(",")[0] ;
-             let emoji2 = text.split(",")[1];
-
-  const response = await fetch(`https://tenor.googleapis.com/v2/featured?key=REDACTED_GOOGLE_API_KEY&contentfilter=high&media_filter=png_transparent&component=proactive&collection=emoji_kitchen_v5&q=${emoji1}_${emoji2}`);
-  const data = await response.json();
-  if(data.locale=="") return citel.reply(`Can't Create Mixture, Please Try Other Emojies`)
-  else {
-let media =await getBuffer(data.results[0].url)
-
-let sticker = new Sticker(media, {
-                    pack: global.packname, 
-                    author: global.author, 
-                    type: StickerTypes.FULL ,
-                    categories: ["🤩", "🎉"], 
-                    id: "12345", 
-                    quality: 100,
-                });
-const buffer = await sticker.toBuffer();
- return Void.sendMessage(citel.chat, {sticker: buffer}, {quoted: citel });
+             if (!text) return citel.reply(`Example : ${prefix}emix 😅,🤔`);
+             let [emoji1, emoji2] = text.split `,`;
+             let anu = await fetchJson(`https://tenor.googleapis.com/v2/featured?key=REDACTED_GOOGLE_API_KEY&contentfilter=high&media_filter=png_transparent&component=proactive&collection=emoji_kitchen_v5&q=${encodeURIComponent(emoji1 )}_${encodeURIComponent(emoji2)}`);
+             for (let res of anu.results) {
+                 let encmedia = await Void.sendImageAsSticker(citel.chat, res.url, citel, {
+                     packname: global.packname,
+                     author: global.author,
+                     categories: res.tags,
+                 });
+                 await fs.unlinkSync(encmedia);
              }
          }
      )
@@ -305,7 +291,7 @@ const buffer = await sticker.toBuffer();
  cmd({
              pattern: "chatbot",
              desc: "activates and deactivates chatbot.\nuse buttons to toggle.",
-             category: "core",
+             category: "misc",
              filename: __filename
          },
          async(Void, citel, text,{ isCreator }) => {
@@ -358,7 +344,7 @@ const buffer = await sticker.toBuffer();
                              },
                          ];
                          let chatbott= await chatbot.findOne({ id: 'chatbot' })
-                         await Void.sendButtonText(citel.chat, buttons, `Chatbot Status: ${chatbott.worktype} `, 'King-Md', citel);
+                         await Void.sendButtonText(citel.chat, buttons, `Chatbot Status: ${chatbott.worktype} `, 'Hasi-Md', citel);
                         citel.reply(`Chatbot Status: ${chatbott.worktype} \n*Use:* ${prefix}chatbot on\n${prefix}chatbot off`)
                         }
              }
@@ -407,7 +393,7 @@ const buffer = await sticker.toBuffer();
 cmd({
   pattern: "bot",
   desc: "activates and deactivates bot.\nuse buttons to toggle.",
-  category: "core",
+  category: "misc",
   filename: __filename,
 },
 async(Void, citel, text,{isCreator}) => {
@@ -465,7 +451,6 @@ let buttons = [{
 })   
          
      //---------------------------------------------------------------------------
- 
  cmd({
              pattern: "antilink",
              desc: "activates and deactivates antilink.\nuse buttons to toggle.",
@@ -521,7 +506,7 @@ catch (err) { return citel.reply("```Error While Fetching Snapshot```")}
 
      //---------------------------------------------------------------------------
  cmd({ on: "body" }, async(Void, citel) => {
-     if (Config.autoreaction === 'true') {
+     if (Config.autoreaction === 'true' && citel.text.startsWith(prefix)) {
          const emojis = ['❤', '💕', '😻', '🧡', '💛', '💚', '💙', '💜', '🖤', '❣', '💞', '💓', '💗', '💖', '💘', '💝', '💟', '♥', '💌', '🙂', '🤗', '😌', '😉', '🤗', '😊', '🎊', '🎉', '🎁', '🎈', '👋']
          const emokis = emojis[Math.floor(Math.random() * (emojis.length))]
          Void.sendMessage(citel.chat, {
