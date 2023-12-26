@@ -4,7 +4,7 @@ if (fs.existsSync('config.env')) require('dotenv').config({ path: __dirname+'/co
 
 //═══════[Required Variables]════════\\
 global.owner = process.env.OWNER_NUMBER.split(",")
-global.mongodb = process.env.MONGODB_URI || "url"
+global.mongodb = process.env.MONGODB_URI || "mongodb+srv://REDACTED_USER:REDACTED_PASS@cluster.example.mongodb.net/"
 global.port= process.env.PORT || 5000
 global.email = 'infiniteytff@gmail.com'
 global.github = 'https://github.com/chhaseeb47/HASI-MD'
