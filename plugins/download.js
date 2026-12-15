@@ -70,7 +70,7 @@ cmd({
 
     const { desc, thumb, video_sd, video_hd } = data.result;
 
-    const caption = `╭━━〔 𝐇ᴀsɪ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎︎\n`
+    const caption = `╭━━〔 𝐍ᴏᴠᴀ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎︎\n`
       + `┃▸ *Description:* ${desc || "No description"}\n`
       + `╰━━━𒊹︎︎︎\n\n`
       + `📹 *Download Options:*\n`
@@ -192,7 +192,7 @@ cmd({
       react: { text: "⬆️", key: m.key }
     });
 
-    const caption = `╭━━〔 𝐇ᴀsɪ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎︎︎\n`
+    const caption = `╭━━〔 𝐍ᴏᴠᴀ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎︎︎\n`
       + `┃▸ *File Name:* ${file_name}\n`
       + `┃▸ *File Type:* ${mime_type}\n`
       + `╰━━━𒊹︎︎︎\n\n`
@@ -242,14 +242,14 @@ cmd({
     const app = data.datalist.list[0];
     const appSize = (app.size / 1048576).toFixed(2); // Convert bytes to MB
 
-    const caption = `╭━━〔 𝐇ᴀsɪ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎
+    const caption = `╭━━〔 𝐍ᴏᴠᴀ 𝐌ᴅ 𝐃ᴏᴡɴʟᴏᴀᴅᴇʀ 〕━┈𒊹︎︎︎
 ┃ 📦 *Name:* ${app.name}
 ┃ 🏋 *Size:* ${appSize} MB
 ┃ 📦 *Package:* ${app.package}
 ┃ 📅 *Updated On:* ${app.updated}
 ┃ 👨‍💻 *Developer:* ${app.developer.name}
 ╰━━━━━━━━━━━━━━━┈𒊹︎︎︎
-🔗 *𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ*`;
+🔗 *𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ*`;
 
     await conn.sendMessage(from, { react: { text: "⬆️", key: m.key } });
 
@@ -300,7 +300,7 @@ cmd({
         document: { url: downloadUrl },
         mimetype: response.data.result.mimetype,
         fileName: response.data.result.fileName,
-        caption: "*𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ*"
+        caption: "*𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ*"
       }, { quoted: m });
 
       await conn.sendMessage(from, { react: { text: "✅", key: m.key } });

@@ -1,8 +1,8 @@
 {
-  "name": "Hasi-md",
-  "description": "Javascript WhatsApp bot made by Haseeb",
-  "logo": "https://files.catbox.moe/8164u3.png",
-  "keywords": ["HASI-MD"],
+  "name": "NOVA-MD",
+  "description": "NOVA-MD Multi-Device WhatsApp Bot",
+  "logo": "./assets/logo.jpg",
+  "keywords": ["NOVA-MD", "whatsapp-bot", "baileys"],
   "success_url": "/",
 
     "stack": "container",
@@ -16,7 +16,7 @@
     "STICKER_NAME": {
       "description": "type your sticker pack name.",
       "required": false,
-      "value": "𝐇ᴀsɪ 𝐌ᴅ"
+      "value": "𝐍ᴏᴠᴀ 𝐌ᴅ"
     }, 
       
     "PREFIX": {
@@ -78,14 +78,14 @@
     "AUTO_STATUS_MSG": {
       "description": "Type custom message on status reply",
       "required": true,
-      "value": "*SEEN YOUR STATUS BY HASI-MD 🔥*"
+      "value": "*SEEN YOUR STATUS BY NOVA-MD 🔥*"
    
      }, 
     
     "OWNER_NAME": {
       "description": "Type Bot Owner Name.",
       "required": false,
-      "value": "*𝐇ᴀsɪ 𝐌ᴅ*"
+      "value": "*𝐍ᴏᴠᴀ 𝐌ᴅ*"
 }, 
 
     "OWNER_NUMBER": {
@@ -98,7 +98,7 @@
     "BOT_NAME": {
       "description": "Type here the bot name.",
       "required": false,
-      "value": "𝐇ᴀsɪ 𝐌ᴅ"
+      "value": "𝐍ᴏᴠᴀ 𝐌ᴅ"
 
       }, 
 
@@ -129,15 +129,15 @@
     },
     
     "MENU_IMAGE_URL": {
-      "description": "add url for mention reply and menu if want.",
+      "description": "add url or local path for mention reply and menu if want.",
       "required": false,
-      "value": "https://files.catbox.moe/8164u3.png"
+      "value": "./assets/logo.jpg"
     },
     
      "DESCRIPTION": {
       "description": "add caption for menu and other",
       "required": false,
-      "value": "*📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ*"
+      "value": "*📌 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ*"
     },
 
       "DELETE_LINKS": {

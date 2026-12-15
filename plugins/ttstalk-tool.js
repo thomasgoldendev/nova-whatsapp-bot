@@ -30,7 +30,7 @@ Example:
         const stats = data.data.stats;
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 *│ 👤 Username:* @${user.uniqueId}
 *│ 📛 Nickname:* ${user.nickname}
 *│ ✅ Verified:* ${user.verified ? "Yes" : "No"}
@@ -48,7 +48,7 @@ Example:
 *│ 🔗 Profile:* https://www.tiktok.com/@${user.uniqueId}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(

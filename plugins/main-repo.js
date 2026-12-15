@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const config = require('../config');
 const { cmd } = require('../command');
 
 // Safe fetch for all Node versions
@@ -15,7 +16,7 @@ cmd({
     filename: __filename
 }, async (conn, mek, m, { from, reply }) => {
 
-    const githubRepoURL = 'https://github.com/chhaseeb47/HASI-MD';
+    const githubRepoURL = process.env.REPO_URL || 'https://github.com/NOVA-MD/NOVA-MD';
 
     try {
         const match = githubRepoURL.match(/github\.com\/([^/]+)\/([^/]+)/);
@@ -30,9 +31,9 @@ cmd({
         const repoData = await response.json();
 
         const caption = `
-❛ ━━━━･🍁❪ 𝐇𝐀𝐒𝐈 𝐌𝐃 𝐆𝐈𝐓 ❫🍁･━━━━ ❜
+❛ ━━━━･✨❪ 𝐍𝐎𝐕𝐀 𝐌𝐃 𝐆𝐈𝐓 ❫✨･━━━━ ❜
 
-🍁 𝐁𝐨𝐭   : ${repoData.name}
+✨ 𝐁𝐨𝐭   : ${repoData.name}
 👑 𝐎𝐰𝐧𝐞𝐫 : ${repoData.owner.login}
 ⭐ 𝐒𝐭𝐚𝐫𝐬  : ${repoData.stargazers_count}
 🍴 𝐅𝐨𝐫𝐤𝐬  : ${repoData.forks_count}
@@ -40,19 +41,11 @@ cmd({
 🔗 𝐆𝐢𝐭𝐡𝐮𝐛 𝐔𝐫𝐥 :
 ${repoData.html_url}
 
-╭━━━〔 📞 𝐂𝐨𝐧𝐭𝐚𝐜𝐭 〕━━━╮
-👨🏻‍💻𝐃𝐞𝐯 : https://wa.link/j8sksj
-╰━━━━━━━━━━━━━━━━━╯
-
-╭━〔 📢 𝐒𝐮𝐩𝐩𝐨𝐫𝐭 𝐂𝐡𝐚𝐧𝐧𝐞𝐥 〕━╮
-https://whatsapp.com/channel/0029VbBgtzUFCCoaZVCQ5d1V
-╰━━━━━━━━━━━━━━━━━━━╯
-
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(from, {
-            image: { url: 'https://files.catbox.moe/8164u3.png' },
+            image: { url: config.MENU_IMAGE_URL },
             caption,
             contextInfo: {
                 mentionedJid: [m.sender],
@@ -60,7 +53,7 @@ https://whatsapp.com/channel/0029VbBgtzUFCCoaZVCQ5d1V
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363422510118376@newsletter',
-                    newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                    newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }
             }
@@ -80,7 +73,7 @@ https://whatsapp.com/channel/0029VbBgtzUFCCoaZVCQ5d1V
         console.error("REPO ERROR:", err);
         reply(`
 ╔═══════════╗
-║🍁 𝐇𝐀𝐒𝐈 𝐌𝐃 𝐆𝐈𝐓 🍁║
+║✨ 𝐍𝐎𝐕𝐀 𝐌𝐃 𝐆𝐈𝐓 ✨║
 ╠═══════════╣
 ║ ❎ 𝐑𝐞𝐩𝐨 𝐅𝐞𝐭𝐜𝐡 𝐅𝐚𝐢𝐥𝐞𝐝 
 ║ ⏳ 𝐓𝐫𝐲 𝐀𝐠𝐚𝐢𝐧 𝐋𝐚𝐭𝐞r   

@@ -26,7 +26,7 @@ async (conn, mek, m, { from, reply, isCreator }) => {
             "*🛠️ 𝗽𝗿𝗲𝗽𝗮𝗿𝗶𝗻𝗴 𝘂𝗽𝗱𝗮𝘁𝗲 𝗰𝗼𝗺𝗽𝗼𝗻𝗲𝗻𝘁𝘀....*",
             "*📦 𝗳𝗶𝗻𝗮𝗹𝗶𝘇𝗶𝗻𝗴 𝗽𝗮𝗰𝗸𝗮𝗴𝗲𝘀....*",
             "*⚡ 𝗼𝗽𝘁𝗶𝗺𝗶𝘇𝗶𝗻𝗴 𝗽𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲....*",
-            "*🔃 𝗛𝗔𝗦𝗜-𝗠𝗗 𝗥𝗘𝗦𝗧𝗔𝗥𝗧...*",
+            "*🔃 𝗡𝗢𝗩𝗔-𝗠𝗗 𝗥𝗘𝗦𝗧𝗔𝗥𝗧...*",
             "*♻️ 𝗿𝗲𝘀𝘁𝗮𝗿𝘁𝗶𝗻𝗴 𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀...*"
         ];
 
@@ -50,7 +50,7 @@ async (conn, mek, m, { from, reply, isCreator }) => {
 
         // Final message before restart
         await conn.sendMessage(from, {
-            text: '- *𝗛𝗔𝗦𝗜 𝗠𝗗  𝘂𝗽𝗱𝗮𝘁𝗲 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗲𝗱 𝗿𝗲𝘀𝘁𝗮𝗿𝘁𝗶𝗻𝗴*'
+            text: '- *𝗡𝗢𝗩𝗔 𝗠𝗗  𝘂𝗽𝗱𝗮𝘁𝗲 𝗰𝗼𝗺𝗽𝗹𝗲𝘁𝗲𝗱 𝗿𝗲𝘀𝘁𝗮𝗿𝘁𝗶𝗻𝗴*'
         }, { quoted: mek });
 
         // Execute restart after a short delay

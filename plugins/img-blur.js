@@ -75,7 +75,7 @@ cmd({
 
     await conn.sendMessage(m.chat, {
       image: imageBuffer,
-      caption: `> *𝐌𝐀𝐅𝐈𝐀-𝐀𝐃𝐄𝐄𝐋*`
+      caption: `> *𝐍𝐎𝐕𝐀-𝐌𝐃*`
     });
 
   } catch (error) {

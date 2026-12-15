@@ -30,7 +30,7 @@ cmd({
         });
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│🎶 ${video.title}
 *│⏱️ ${video.timestamp}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*

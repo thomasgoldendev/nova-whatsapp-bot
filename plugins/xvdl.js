@@ -4,7 +4,7 @@ import fetch from 'node-fetch';
 let handler = async (m, { conn, args, text, usedPrefix, command }) => {
   // NSFW Check
   let chat = global.db.data.chats[m.chat];
-  if (!chat.nsfw) throw `🚫 *HASI MD: NSFW Disabled*\n\nYeh group NSFW content support nahi karta. Enable karne ke liye type karein: *${usedPrefix}enable* nsfw`;
+  if (!chat.nsfw) throw `🚫 *NOVA-MD: NSFW Disabled*\n\nYeh group NSFW content support nahi karta. Enable karne ke liye type karein: *${usedPrefix}enable* nsfw`;
 
   // Age Check
   let userAge = global.db.data.users[m.sender].age;
@@ -23,7 +23,7 @@ let handler = async (m, { conn, args, text, usedPrefix, command }) => {
       const res = await xvideosdl(text);
       const { title, url, views, duration } = res.result;
 
-      let caption = `🎬 *HASI MD DOWNLOADER*\n\n📌 *Title:* ${title}\n👁️ *Views:* ${views}\n\n_Video send ho rahi hai, baraye meherbani intezar karein..._`;
+      let caption = `🎬 *NOVA-MD DOWNLOADER*\n\n📌 *Title:* ${title}\n👁️ *Views:* ${views}\n\n_Video send ho rahi hai, baraye meherbani intezar karein..._`;
       
       // Sending video buffer directly
       const response = await fetch(url);
@@ -41,14 +41,14 @@ let handler = async (m, { conn, args, text, usedPrefix, command }) => {
         return `*${i + 1}.* ${v.title}\n⏱️ *Duration:* ${v.duration}\n🔗 *Link:* ${v.url}`
       }).join('\n\n---\n\n');
 
-      let mainCaption = `✨ *HASI MD SEARCH RESULTS* ✨\n\nQuery: _"${text}"_\n\n${searchResults}\n\n📌 *Note:* Video download karne ke liye link copy karke *${usedPrefix + command} <link>* bhejien.`;
+      let mainCaption = `✨ *NOVA-MD SEARCH RESULTS* ✨\n\nQuery: _"${text}"_\n\n${searchResults}\n\n📌 *Note:* Video download karne ke liye link copy karke *${usedPrefix + command} <link>* bhejien.`;
       
       m.reply(mainCaption);
       await m.react('🔍');
     }
   } catch (error) {
     console.error(error);
-    throw `❌ *Hasi MD Error:* Video fetch karne mein masla hua.`;
+    throw `❌ *NOVA-MD Error:* Video fetch karne mein masla hua.`;
   }
 };
 

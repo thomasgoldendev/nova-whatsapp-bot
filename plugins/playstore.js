@@ -26,8 +26,8 @@ async (conn, mek, m, { from, q, reply }) => {
 
         const app = data[0];
 
-        // 🎨 FAIZAN-MD STYLE (ONLY STYLE CHANGED)
-        const msg = `*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+        // 🎨 NOVA-MD STYLE (ONLY STYLE CHANGED)
+        const msg = `*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│☢︎︎ 📱 ᴀᴘᴘ ɴᴀᴍᴇ:* ${app.name}
 *│☢︎︎ 👨‍💻 ᴅᴇᴠᴇʟᴏᴘᴇʀ:* ${app.developer}
 *│☢︎︎ ⭐ ʀᴀᴛɪɴɢ:* ${app.rating}
@@ -37,7 +37,7 @@ async (conn, mek, m, { from, q, reply }) => {
 *│☢︎︎ 🔗 ʟɪɴᴋ:* ${app.link}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`;
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`;
 
         await conn.sendMessage(from, {
             image: { url: app.img },

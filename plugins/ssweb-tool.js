@@ -31,14 +31,14 @@ async (conn, mek, m, {
     // give credit and use
     const imageMessage = {
       image: { url: screenshotUrl },
-      caption: "*WEB SS DOWNLOADER*\n\n> *𝐇ᴀsɪ 𝐌ᴅ*",
+      caption: "*WEB SS DOWNLOADER*\n\n> *𝐍ᴏᴠᴀ 𝐌ᴅ*",
       contextInfo: {
         mentionedJid: [m.sender],
         forwardingScore: 999,
         isForwarded: true,
         forwardedNewsletterMessageInfo: {
           newsletterJid: '120363422510118376@newsletter',
-          newsletterName: "𝐇ᴀsɪ 𝐌ᴅ",
+          newsletterName: "𝐍ᴏᴠᴀ 𝐌ᴅ",
           serverMessageId: 143,
         },
       },

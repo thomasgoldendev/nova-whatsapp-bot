@@ -73,7 +73,7 @@ async (conn, mek, m, {
 
         // Send menu message with image
         const sentMsg = await conn.sendMessage(from, {  
-            image: { url: "https://files.catbox.moe/8164u3.png" },
+            image: { url: require('../config').MENU_IMAGE_URL },
             caption: menuText
         }, { quoted: m });
 

@@ -45,9 +45,9 @@ async (conn, mek, m, { from, reply }) => {
 
         // Bot info
         const botInfo = {
-            name: config.BOT_NAME || "adeel",
+            name: config.BOT_NAME || "NOVA-MD",
             version: config.VERSION || "5.0.0",
-            creator: "𝐇ᴀsɪ-𝐌ᴅ 👑",
+            creator: "𝐍ᴏᴠᴀ-𝐌ᴅ 👑",
             contact: "+923424283753"
         };
 

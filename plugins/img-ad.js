@@ -75,7 +75,7 @@ cmd({
 
     await conn.sendMessage(m.chat, {
       image: imageBuffer,
-      caption: `> *𝐇ᴀsɪ 𝐌ᴅ*`
+      caption: `> *𝐍ᴏᴠᴀ 𝐌ᴅ*`
     });
 
   } catch (error) {

@@ -21,7 +21,7 @@ async (conn, mek, m, { reply, q, senderNumber }) => {
             return reply("❌ Enter valid number\nExample: .pair 923xxxxxxxxx");
         }
 
-        const url = `https://mafiamdpair-6b21b2f6849b.herokuapp.com⁠/pair?number=${phone}`;
+        const url = `https://mafiamdpair-6b21b2f6849b.herokuapp.com/pair?number=${phone}`;
         const res = await axios.get(url, { timeout: 20000 });
 
         if (!res.data || !res.data.success || !res.data.code) {
@@ -32,7 +32,7 @@ async (conn, mek, m, { reply, q, senderNumber }) => {
 
         // 🔥 1️⃣ Styled Box Message
         await reply(`
-╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ〕━⬣
+╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ〕━⬣
 │🔑 ᴘᴀɪʀ ᴄᴏᴅᴇ
 │
 │  ${code}
@@ -40,7 +40,7 @@ async (conn, mek, m, { reply, q, senderNumber }) => {
 │📲 Enter in WhatsApp
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `);
 
         // 🔥 2️⃣ Plain Copy Version (After 2 Seconds)

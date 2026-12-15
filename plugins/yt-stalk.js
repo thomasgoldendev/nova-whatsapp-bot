@@ -32,7 +32,7 @@ cmd({
       + `┃🎥 *Videos:* ${yt.video_count}\n`
       + `┃🔗 *Channel Link:* (${yt.channel})\n`
       + `╰━━━⪼\n\n`
-      + `🔹 *📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ*`;
+      + `🔹 *📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ*`;
 
     await conn.sendMessage(from, {
       image: { url: yt.avatar },

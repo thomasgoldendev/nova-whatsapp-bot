@@ -57,7 +57,7 @@ async (conn, mek, m, { from, sender, pushname, reply }) => {
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -129,7 +129,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -137,7 +137,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: "𝐇ᴀsɪ 𝐌ᴅ",
+                        newsletterName: "𝐍ᴏᴠᴀ 𝐌ᴅ",
                         serverMessageId: 143
                     }
                 }
@@ -195,7 +195,7 @@ async (conn, mek, m, { from, quoted, reply }) => {
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -203,7 +203,7 @@ async (conn, mek, m, { from, quoted, reply }) => {
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 144
                     }
                 }
@@ -278,7 +278,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -286,7 +286,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -356,7 +356,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -364,7 +364,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -423,7 +423,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -431,7 +431,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -494,7 +494,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -502,7 +502,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -546,7 +546,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -554,7 +554,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -605,7 +605,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -613,7 +613,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -666,7 +666,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -674,7 +674,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -735,7 +735,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -743,7 +743,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }
@@ -794,7 +794,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png ` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -802,7 +802,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }

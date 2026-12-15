@@ -16,13 +16,13 @@ async (conn, mek, m, { from, args, reply }) => {
     const query = args.join(" ").trim();
     if (!query) {
         return reply(`
-╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │🎥 Video Name Ya Link Do
 │
 │Example:
 │ .video Alan Walker Faded
 ╰━━━━━━━━━━━━━━━━━━━━⬣
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `);
     }
 
@@ -55,12 +55,12 @@ async (conn, mek, m, { from, args, reply }) => {
         const result = data.data;
 
         const caption =
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │🎬 ${result.title}
 │
 │🎚 Quality: ${result.quality}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`;
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`;
 
         await conn.sendMessage(from, {
             video: { url: result.downloadUrl },
@@ -73,11 +73,11 @@ async (conn, mek, m, { from, args, reply }) => {
         console.error("Video Plugin Error:", error.message);
 
         reply(`
-╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Download Failed
 │ ${error.message}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `);
     }
 

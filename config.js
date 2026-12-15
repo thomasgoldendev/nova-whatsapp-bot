@@ -1,5 +1,8 @@
 const fs = require('fs');
+const path = require('path');
 if (fs.existsSync('config.env')) require('dotenv').config({ path: './config.env' });
+
+const DEFAULT_LOGO = path.join(__dirname, 'assets', 'logo.jpg');
 
 function convertToBool(text, fault = 'true') {
     return text === fault ? true : false;
@@ -13,7 +16,7 @@ AUTO_STATUS_REPLY: process.env.AUTO_STATUS_REPLY || "false",
 // make true if you want auto reply on status 
 AUTO_STATUS_REACT: process.env.AUTO_STATUS_REACT || "true",
 // make true if you want auto reply on status 
-AUTO_STATUS_MSG: process.env.AUTO_STATUS_MSG || "*𝐘𝐎𝐔𝐑 𝐒𝐓𝐀𝐓𝐔𝐒 𝙎𝙀𝙀𝙉 𝘽𝙔 𝙃𝙖𝙨𝙞 𝙈𝘿*",
+AUTO_STATUS_MSG: process.env.AUTO_STATUS_MSG || "*𝐘𝐎𝐔𝐑 𝐒𝐓𝐀𝐓𝐔𝐒 𝙎𝙀𝙀𝙉 𝘽𝙔 𝙉𝙤𝙫𝙖 𝙈𝘿*",
 // set the auto reply massage on status reply  
 ANTI_DELETE: process.env.ANTI_DELETE || "true",
 // set true false for anti delete     
@@ -27,15 +30,13 @@ ANTI_LINK: process.env.ANTI_LINK || "true",
 // make anti link true,false for groups 
 MENTION_REPLY: process.env.MENTION_REPLY || "false",
 // make true if want auto voice reply if someone menetion you 
-MENU_IMAGE_URL: process.env.MENU_IMAGE_URL || "https://files.catbox.moe/8164u3.png",
-// add custom menu and mention reply image url
+MENU_IMAGE_URL: process.env.MENU_IMAGE_URL || DEFAULT_LOGO,
+// add custom menu and mention reply image url or local path
 PREFIX: process.env.PREFIX || ".",
 // add your prifix for bot   
-BOT_NAME: process.env.BOT_NAME || "𝐇ᴀsɪ 𝐌ᴅ",
-// add bot namw here for menu
-AUTO_STATUS_REACT: process.env.AUTO_STATUS_REACT || "true",
-// true to get auto status react
-STICKER_NAME: process.env.STICKER_NAME || "𝐇ᴀsɪ 𝐌ᴅ",
+BOT_NAME: process.env.BOT_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
+// add bot name here for menu
+STICKER_NAME: process.env.STICKER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
 // type sticker pack name 
 CUSTOM_REACT: process.env.CUSTOM_REACT || "false",
 // make this true for custum emoji react    
@@ -45,13 +46,13 @@ DELETE_LINKS: process.env.DELETE_LINKS || "false",
 // automatic delete links witho remove member 
 OWNER_NUMBER: process.env.OWNER_NUMBER || "923424283753",
 // add your bot owner number
-OWNER_NAME: process.env.OWNER_NAME || "𝐇ᴀsɪ 𝐌ᴅ",
+OWNER_NAME: process.env.OWNER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
 // add bot owner name
-DESCRIPTION: process.env.DESCRIPTION || "*📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ*",
-// add bot owner name    
-ALIVE_IMG: process.env.ALIVE_IMG || "https://files.catbox.moe/8164u3.png",
+DESCRIPTION: process.env.DESCRIPTION || "*📌 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ*",
+// add bot description    
+ALIVE_IMG: process.env.ALIVE_IMG || DEFAULT_LOGO,
 // add img for alive msg
-LIVE_MSG: process.env.LIVE_MSG || "> I'm alive *𝐇ᴀsɪ 𝐌ᴅ*🔥",
+LIVE_MSG: process.env.LIVE_MSG || "> I'm alive *𝐍ᴏᴠᴀ 𝐌ᴅ*🔥",
 // add alive msg here 
 READ_MESSAGE: process.env.READ_MESSAGE || "false",
 // Turn true or false for automatic read msgs

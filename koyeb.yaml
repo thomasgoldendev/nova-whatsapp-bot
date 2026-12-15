@@ -1,6 +1,6 @@
-name: ANAYAT-AI
+name: NOVA-MD
 services:
-  - name: ANAYAT-AI-service
+  - name: NOVA-MD-service
     type: web
     ports:
       - 5000

@@ -51,13 +51,13 @@ async (conn, mek, m, { q, command, isCreator, reply }) => {
         await conn.newsletterReactMessage(channelMeta.id, messageId, emoji);
 
         return reply(`
-╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣
+╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣
 │ ✅ Reaction Sent Successfully
 │ 📢 Channel: ${channelMeta.name}
 │ 🔤 Reaction: ${emoji}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌 ᴘᴏᴡᴇʀ ʙʏ ᴍᴀғɪᴀ ᴀᴅᴇᴇʟ
+> 📌 ᴘᴏᴡᴇʀ ʙʏ ɴᴏᴠᴀ ᴍᴅ
 `);
     } catch (e) {
         console.error(e);

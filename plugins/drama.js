@@ -58,11 +58,11 @@ cmd({
 
         if (args.length < 2) {
             return reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│♲︎︎︎ 🎬 ᴜsᴀɢᴇ:* .drama video <name>
 *│♲︎︎︎ 📄 ᴅᴏᴄ ᴍᴏᴅᴇ:* .drama doc <name>
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `)
         }
 
@@ -83,14 +83,14 @@ cmd({
         const data = await fetchVideo(video.url)
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│♲︎︎︎ 🎬 ᴛɪᴛʟᴇ:* ${data.title}
 *│♲︎︎︎ 🎞 ǫᴜᴀʟɪᴛʏ:* ${data.quality}
 *│♲︎︎︎ 📥 ᴍᴏᴅᴇ:* ${mode === "doc" ? "Document" : "Video"}
 *│♲︎︎︎ ⚙️ sᴛᴀᴛᴜs:* Downloaded
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `
 
         const messageData = mode === "doc"
@@ -134,11 +134,11 @@ cmd({
         console.log(e)
 
         reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ ᴅᴏᴡɴʟᴏᴀᴅ ғᴀɪʟᴇᴅ*
 *│❤️‍🔥 ʀᴇᴀsᴏɴ:* API Error
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `)
         await conn.sendMessage(from, { react: { text: "❌", key: m.key } })
     }

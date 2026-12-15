@@ -20,12 +20,12 @@ cmd({
     const apiUrl = `https://api.github.com/repos/${repoName}`;
     const { data } = await axios.get(apiUrl, {
       headers: {
-        "User-Agent": "chhaseeb47"
+        "User-Agent": "NOVA-MD"
       }
     });
 
     const msg = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│ 📁 𝐑𝐞𝐩𝐨:* ${data.name}
 *│ 👤 𝐎𝐰𝐧𝐞𝐫:* ${data.owner.login}
 *│ ⭐ 𝐒𝐭𝐚𝐫𝐬:* ${data.stargazers_count}
@@ -37,7 +37,7 @@ cmd({
 *│ 🔄 𝐔𝐩𝐝𝐚𝐭𝐞𝐝:* ${new Date(data.updated_at).toDateString()}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
     await conn.sendMessage(from, { text: msg }, { quoted: m });

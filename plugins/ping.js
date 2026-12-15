@@ -21,7 +21,7 @@ async (conn, mek, m, { from, reply }) => {
         const speed = Date.now() - m.messageTimestamp * 1000;
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│⚡ ᗷOT Տᑭᗴᗴᗪ*
 *│*
 *│🚀 sᴘᴇᴇᴅ:* ${speed}ms
@@ -29,7 +29,7 @@ async (conn, mek, m, { from, reply }) => {
 *│❤️‍🔥 ᴠᴇʀsɪᴏɴ:* v${config.VERSION || "5.0.0"}
 *╰━━━━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(from, {
@@ -40,7 +40,7 @@ async (conn, mek, m, { from, reply }) => {
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363422510118376@newsletter',
-                    newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                    newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }
             }
@@ -81,7 +81,7 @@ async (conn, mek, m, { from, reply }) => {
         const speed = Date.now() - start;
 
         const msg = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│⚡ 𝐐𝐔𝐈𝐂𝐊 𝐏𝐈𝐍𝐆*
 *│*
 *│🚀 𝐒𝐩𝐞𝐞𝐝:* ${speed}ms
@@ -89,7 +89,7 @@ async (conn, mek, m, { from, reply }) => {
 *│📦 𝐕𝐞𝐫𝐬𝐢𝐨𝐧:* v${config.VERSION || "5.0.0"}
 *╰━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(from, {
@@ -100,7 +100,7 @@ async (conn, mek, m, { from, reply }) => {
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363422510118376@newsletter',
-                    newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                    newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }
             }

@@ -12,7 +12,7 @@ cmd({
   try {
     if (!q) {
       return reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ Please provide a valid Twitter/X username*
 *│📌 Example:* .xstalk elonmusk
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
@@ -29,7 +29,7 @@ cmd({
 
     if (!data || !data.status || !data.data) {
       return reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│⚠️ Failed to fetch Twitter/X user details*
 *│⏳ Please try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
@@ -40,7 +40,7 @@ cmd({
     const verified = user.verified ? "Yes ✅" : "No ❌";
 
     const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│ 👤 𝐍𝐚𝐦𝐞:* ${user.name}
 *│ 🆔 𝐔𝐬𝐞𝐫𝐧𝐚𝐦𝐞:* @${user.username}
 *│ ✔️ 𝐕𝐞𝐫𝐢𝐟𝐢𝐞𝐝:* ${verified}
@@ -51,7 +51,7 @@ cmd({
 *│ 🔗 𝐏𝐫𝐨𝐟𝐢𝐥𝐞:* ${user.url}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
     await conn.sendMessage(from, {
@@ -62,7 +62,7 @@ cmd({
   } catch (error) {
     console.error("XSTALK ERROR:", error);
     reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ Twitter/X stalk error*
 *│⏳ Please try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*

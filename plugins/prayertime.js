@@ -53,7 +53,7 @@ async(conn, mek, m, {from, l, quoted, body, isCmd, command, args, q, isGroup, se
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/8164u3.png` },
+                image: { url: require('../config').MENU_IMAGE_URL },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
@@ -61,7 +61,7 @@ async(conn, mek, m, {from, l, quoted, body, isCmd, command, args, q, isGroup, se
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: '120363422510118376@newsletter',
-                        newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                        newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
                 }

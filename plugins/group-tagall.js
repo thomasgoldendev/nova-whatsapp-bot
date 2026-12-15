@@ -44,7 +44,7 @@ async (conn, mek, m, { from, participants, reply, isGroup, senderNumber, groupAd
             teks += `${randomEmoji} @${mem.id.split('@')[0]}\n`;
         }
 
-        teks += "└──⬣ 𝐇ᴀsɪ 𝐌ᴅ⬣──";
+        teks += "└──⬣ 𝐍ᴏᴠᴀ 𝐌ᴅ⬣──";
 
         conn.sendMessage(from, { text: teks, mentions: participants.map(a => a.id) }, { quoted: mek });
 

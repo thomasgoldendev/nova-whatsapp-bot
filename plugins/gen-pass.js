@@ -56,7 +56,7 @@ cmd({
 
     // Send the message with the generated password
     await conn.sendMessage(from, {
-      text: "🔐 *Your Strong Password* 🔐\n\nPlease find your generated password below:\n\n" + generatedPassword + "\n\n*𝐑𝐄𝐃𝐙𝐎𝐍𝐄-𝐌𝐃*"
+      text: "🔐 *Your Strong Password* 🔐\n\nPlease find your generated password below:\n\n" + generatedPassword + "\n\n*𝐍𝐎𝐕𝐀-𝐌𝐃*"
     }, {
       quoted: quoted
     });

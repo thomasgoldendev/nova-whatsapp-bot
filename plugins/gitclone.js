@@ -12,7 +12,7 @@ cmd({
   try {
     if (!args[0]) {
       return reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ GitHub link missing*
 *│ Example:*
 *│ .gitclone https://github.com/user/repo*
@@ -38,12 +38,12 @@ cmd({
     const fileName = `${repo}.zip`;
 
     await reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│📦 Repository:* ${username}/${repo}
 *│⬇️ Downloading ZIP...*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `);
 
     await conn.sendMessage(from, {
@@ -56,7 +56,7 @@ cmd({
         isForwarded: true,
         forwardedNewsletterMessageInfo: {
           newsletterJid: "120363422510118376@newsletter",
-          newsletterName: "𝐇ᴀsɪ 𝐌ᴅ",
+          newsletterName: "𝐍ᴏᴠᴀ 𝐌ᴅ",
           serverMessageId: 143
         }
       }
@@ -65,7 +65,7 @@ cmd({
   } catch (err) {
     console.error("GITCLONE ERROR:", err);
     reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│❌ GitClone Error*
 *│⏳ Try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*

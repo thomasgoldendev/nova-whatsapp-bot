@@ -33,7 +33,7 @@ async (conn, mek, m, { from, reply, text }) => {
         }
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│☢︎︎ 🎵 ᴛɪᴛʟᴇ:* ${vid.title}
 *│☢︎︎ ⏱ ᴅᴜʀᴀᴛɪᴏɴ:* ${vid.timestamp}
 *│☢︎︎ 📀 ǫᴜᴀɪʟᴛʏ:* ${quality}
@@ -41,7 +41,7 @@ async (conn, mek, m, { from, reply, text }) => {
 *│☢︎︎ ⚙️ sᴛᴀᴛᴜs:* Auto Quality Enabled...
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `
 
         await conn.sendMessage(from, {

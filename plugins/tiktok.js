@@ -87,11 +87,11 @@ async (conn, mek, m, { from, reply, args }) => {
 
     if (!args[0] || !/tiktok\.com/.test(args[0])) {
       return reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│ 🎬 𝐔𝐬𝐚𝐠𝐞:* .tiktok <url>
 *│ 📌 𝐄𝐱𝐚𝐦𝐩𝐥𝐞:* .tt https://vt.tiktok.com/xxxx
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `)
     }
 
@@ -104,14 +104,14 @@ async (conn, mek, m, { from, reply, args }) => {
     const videoBuffer = await fetchPlayableVideo(result.video)
 
     const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│ 🎬 𝐓𝐢𝐭𝐥𝐞:* ${result.title}
 *│ 👤 𝐀𝐮𝐭𝐡𝐨𝐫:* @${result.author}
 *│ 🔐 𝐌𝐨𝐝𝐞:* Encrypted API
 *│ ✅ 𝐒𝐭𝐚𝐭𝐮𝐬:* Downloaded
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `
 
     await conn.sendMessage(from, {
@@ -133,11 +133,11 @@ async (conn, mek, m, { from, reply, args }) => {
     console.error("TT ERROR:", err.message)
 
     reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ 𝐃𝐨𝐰𝐧𝐥𝐨𝐚𝐝 𝐅𝐚𝐢𝐥𝐞𝐝*
 *│ 𝐄𝐫𝐫𝐨𝐫:* ${err.message}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `)
   }
 

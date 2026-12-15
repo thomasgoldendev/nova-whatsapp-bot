@@ -35,7 +35,7 @@ cmd({
         // Send result
         await client.sendMessage(from, {
             image: imageBuffer,
-            caption: "> MAFIA ADEEL 🤍",
+            caption: "> NOVA-MD 🤍",
             mimetype: 'image/png'
         }, { quoted: message });
 

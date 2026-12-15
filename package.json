@@ -1,12 +1,12 @@
 {
-  "name": "HASI-MD",
+  "name": "nova-md",
   "version": "5.0.0",
-  "description": "A WhatsApp Bot Created By HASI",
+  "description": "NOVA-MD — Multi-Device WhatsApp Bot",
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start index.js --deep-monitoring --attach --name HASI-MD",
-    "stop": "pm2 stop HASI-MD",
-    "restart": "pm2 restart HASI-MD"
+    "start": "pm2 start index.js --deep-monitoring --attach --name NOVA-MD",
+    "stop": "pm2 stop NOVA-MD",
+    "restart": "pm2 restart NOVA-MD"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "v7.0.0-rc.6",

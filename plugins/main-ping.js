@@ -1,18 +1,18 @@
 const config = require('../config');
 const { cmd, commands } = require('../command');
 
-// Array of different fancy text styles for MAFI ADEEL
+// Array of different fancy text styles for NOVA-MD
 const botNameStyles = [
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ",
-    "𝐇ᴀsɪ 𝐌ᴅ"
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ",
+    "𝐍ᴏᴠᴀ 𝐌ᴅ"
 ];
 
 // Track current style index
@@ -64,7 +64,7 @@ async (conn, mek, m, { from, quoted, sender, reply }) => {
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363404256215058@newsletter',
-                    newsletterName: "𝐅𝐀𝐈𝐙𝐀𝐍-𝐌𝐃",
+                    newsletterName: "𝐍𝐎𝐕𝐀-𝐌𝐃",
                     serverMessageId: 143
                 }
             }
@@ -90,7 +90,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         const message = await conn.sendMessage(from, { text: '*PINGING...*' })
         const endTime = Date.now()
         const ping = endTime - startTime
-        await conn.sendMessage(from, { text: `*🔥 𝐇ᴀsɪ 𝐌ᴅ SPEED : ${ping}ms*` }, { quoted: message })
+        await conn.sendMessage(from, { text: `*🔥 𝐍ᴏᴠᴀ 𝐌ᴅ SPEED : ${ping}ms*` }, { quoted: message })
     } catch (e) {
         console.log(e)
         reply(`${e}`)

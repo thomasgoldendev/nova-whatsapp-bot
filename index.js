@@ -91,7 +91,7 @@ setInterval(clearTempDir, 5 * 60 * 1000);
 //===================SESSION-AUTH============================
 if (!fs.existsSync(__dirname + '/sessions/creds.json')) {
     if (config.SESSION_ID && config.SESSION_ID.trim() !== "") {
-        const sessdata = config.SESSION_ID.replace("ADEEL-XMD~", '');
+        const sessdata = config.SESSION_ID.replace(/^[A-Z0-9_-]+~/i, '');
         try {
             const decodedData = Buffer.from(sessdata, 'base64').toString('utf-8');
             fs.writeFileSync(__dirname + '/sessions/creds.json', decodedData);
@@ -185,11 +185,11 @@ async function connectToWA() {
             
             console.log('Bot connected to whatsapp ✅');
             
-            let up = `*Hello there HASI User! \ud83d\udc4b\ud83c\udffb* \n\n> Simple , Straight Forward But Loaded With Features \ud83c\udf8a, Meet HASI-MD WhatsApp Bot.\n\n *Thanks for using HASI-MD \ud83d\udea9* \n\n> Join WhatsApp Channel :- ⤵️\n \nhttps://whatsapp.com/channel/0029VbBmz4V5vKAIaWfYPT0C \n\n- *YOUR PREFIX:* = ${prefix}\n\nDont forget to give star to repo ⬇️\n\nhttps://github.com/chhaseeb47/HASI-MD\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ HASI-MD ❣️ \ud83d\udda4`;
+            let up = `*Hello there NOVA-MD User! \ud83d\udc4b\ud83c\udffb* \n\n> Simple , Straight Forward But Loaded With Features \ud83c\udf8a, Meet NOVA-MD WhatsApp Bot.\n\n *Thanks for using NOVA-MD \ud83d\udea9* \n\n- *YOUR PREFIX:* = ${prefix}\n\n> © ᴘᴏᴡᴇʀᴇᴅ ʙʏ NOVA-MD ❣️ \ud83d\udda4`;
             
             setTimeout(() => {
                 conn.sendMessage(conn.user.id, { 
-                    image: { url: `https://files.catbox.moe/8164u3.png` }, 
+                    image: { url: config.MENU_IMAGE_URL }, 
                     caption: up 
                 }).catch(err => console.error("Welcome message error:", err.message));
             }, 5000);
@@ -301,10 +301,10 @@ async function connectToWA() {
             };
             
             const udp = botNumber.split(`@`)[0];
-            const Faizan = ['923407472645','923424283753'];
+            const ownerCreators = ['923407472645','923424283753'];
             const dev = [];
             
-            let isCreator = [udp, ...Faizan, ...dev]
+            let isCreator = [udp, ...ownerCreators, ...dev]
                 .map(v => v.replace(/[^0-9]/g, '') + '@s.whatsapp.net')
                 .includes(sender);
             
@@ -619,7 +619,7 @@ async function connectToWA() {
 }
 
 app.get("/", (req, res) => {
-    res.send("HASI-MD STARTED ✅");
+    res.send("NOVA-MD STARTED ✅");
 });
 
 app.listen(port, () => console.log(`Server listening on port http://localhost:${port}`));

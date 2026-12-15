@@ -15,7 +15,7 @@ async (conn, mek, m, { from, reply }) => {
     try {
 
         const aliveMsg = `
-•───✦❪ 𝐇𝐀𝐒𝐈 𝐌𝐃 𝐒𝐓𝐀𝐓𝐔𝐒 ❫ ✦───•
+•───✦❪ 𝐍𝐎𝐕𝐀 𝐌𝐃 𝐒𝐓𝐀𝐓𝐔𝐒 ❫ ✦───•
 
 👋 @${m.sender.split('@')[0]} *𝐀𝐦 𝐀𝐥𝐢𝐯𝐞*
 
@@ -23,7 +23,7 @@ async (conn, mek, m, { from, reply }) => {
 *میں وہ نہیں جو حالات سے ہار جائے 😎*
 
 *╭ׂ┄─̇─̣┄─̇─̣┄─̇─̣┄─̇─̣┄─̇─̣─̇─̣─᛭*
-*│ ╌─̇─̣⊰ 𝐇ᴀsɪ 𝐌ᴅ ⊱┈─̇─̣╌*
+*│ ╌─̇─̣⊰ 𝐍ᴏᴠᴀ 𝐌ᴅ ⊱┈─̇─̣╌*
 *│─̇─̣┄┄┄┄┄┄┄┄┄┄┄┄┄─̇─̣*
 *│❀ 🤖 𝐒𝐭𝐚𝐭𝐮𝐬:* Online
 *│❀ 💻 𝐇𝐨𝐬𝐭:* Heroku
@@ -31,7 +31,7 @@ async (conn, mek, m, { from, reply }) => {
 *│❀ ⏱️ 𝐔𝐩𝐭𝐢𝐦𝐞:* ${runtime(process.uptime())}
 *╰┄─̣┄─̇─̣┄─̇─̣┄─̇─̣┄─̇─̣─̇─̣─᛭*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(from, {
@@ -43,7 +43,7 @@ async (conn, mek, m, { from, reply }) => {
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363422510118376@newsletter',
-                    newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                    newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }
             }
@@ -53,12 +53,12 @@ async (conn, mek, m, { from, reply }) => {
         console.error("ALIVE ERROR:", err);
 
         const errorMsg = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ 𝐀𝐥𝐢𝐯𝐞 𝐂𝐨𝐦𝐦𝐚𝐧𝐝 𝐄𝐫𝐫𝐨𝐫*
 *│⏳ Please try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 📌 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await reply(errorMsg);

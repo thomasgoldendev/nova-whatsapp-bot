@@ -11,7 +11,7 @@ cmd({
   try {
     if (!q) {
       return reply(
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │ *❌ Channel link missing*
 │✎ Example:
 │ .cid https://whatsapp.com/channel/xxxx
@@ -22,7 +22,7 @@ cmd({
     const match = q.match(/whatsapp\.com\/channel\/([\w-]+)/);
     if (!match) {
       return reply(
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │⚠️ Invalid channel link
 │✔ Use proper WhatsApp
 │  channel URL
@@ -37,7 +37,7 @@ cmd({
       metadata = await conn.newsletterMetadata("invite", inviteId);
     } catch (e) {
       return reply(
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Failed to fetch channel
 │🔒 Link may be expired
 ╰━━━━━━━━━━━━━━━━━━━━⬣`
@@ -46,7 +46,7 @@ cmd({
 
     if (!metadata || !metadata.id) {
       return reply(
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Channel not found
 │⏳ Try again later
 ╰━━━━━━━━━━━━━━━━━━━━⬣`
@@ -54,7 +54,7 @@ cmd({
     }
 
     const infoText =
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │☘︎ 🆔 ID:
 │ ${metadata.id}
 │
@@ -70,7 +70,7 @@ cmd({
   : "Unknown"}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ 𝐇ᴀsɪ 𝐌ᴅ`;
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`;
 
     if (metadata.preview) {
       await conn.sendMessage(from, {
@@ -84,7 +84,7 @@ cmd({
   } catch (error) {
     console.error("CID ERROR:", error);
     reply(
-`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Unexpected Error
 │⏳ Try again later
 ╰━━━━━━━━━━━━━━━━━━━━⬣`

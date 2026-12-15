@@ -5,7 +5,7 @@ const config = require('../config');
 cmd({
     pattern: "uptime",
     alias: ["runtime", "up"],
-    desc: "Live uptime with HASI-MD style",
+    desc: "Live uptime with NOVA-MD style",
     category: "main",
     react: "⏱️",
     filename: __filename
@@ -14,7 +14,7 @@ cmd({
 
         // First message
         let sent = await conn.sendMessage(from, {
-            text: "⏳ *HASI-MD starting uptime…*"
+            text: "⏳ *NOVA-MD starting uptime…*"
         }, { quoted: mek });
 
         // Run for 60 seconds (1 minute)
@@ -23,14 +23,14 @@ cmd({
             const up = runtime(process.uptime());
 
             const text = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│♲︎︎︎ ⏱️ ᴜᴘᴛɪᴍᴇ:* ${up}
 *│✌︎ 🤖 ʙᴏᴛ:* ${config.BOT_NAME}
 *│✍︎ 👑 ᴏᴡɴᴇʀ:* ${config.OWNER_NAME}
 *│✈︎ ⚙️ ᴍᴏᴅᴇ:* ${config.MODE}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> ᴘᴏᴡᴇʀᴇᴅ ʙʏ 𝐇ᴀsɪ 𝐌ᴅ
+> ᴘᴏᴡᴇʀᴇᴅ ʙʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
             await conn.relayMessage(
@@ -52,7 +52,7 @@ cmd({
     } catch (e) {
         console.error("UPTIME ERROR:", e);
         reply(`
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ ᴜᴘᴛɪᴍᴇ ᴇʀʀᴏʀ*
 *│⏳ Please try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*

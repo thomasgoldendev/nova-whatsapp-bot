@@ -32,7 +32,7 @@ cmd({
         const videoUrl = media.find(item => item.type.includes('720p'))?.download_url || media[0].download_url;
 
         // Prepare the new message with the updated caption
-        const desc = `╭━━━〔 *𝐇ᴀsɪ 𝐌ᴅ* 〕━━━┈⊷
+        const desc = `╭━━━〔 *𝐍ᴏᴠᴀ 𝐌ᴅ* 〕━━━┈⊷
 ┃▸╭───────────
 ┃▸┃๏ *PINS DOWNLOADER*
 ┃▸└───────────···๏
@@ -41,7 +41,7 @@ cmd({
 ┇๏ *Title* - ${title}
 ┇๏ *Media Type* - ${media[0].type}
 ╰━━❑━⪼
-> *𝐇ᴀsɪ 𝐌ᴅ*`;
+> *𝐍ᴏᴠᴀ 𝐌ᴅ*`;
 
         // Send the media (video or image) to the user
         if (videoUrl) {

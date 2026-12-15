@@ -39,11 +39,11 @@ ${truncatedCode}
 \`\`\`
 ━━━━━━━━━━━⬣
 ⚡ Full file sent below 📂  
-𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ* ✨`;
+𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ* ✨`;
 
         // Send image with truncated source code
         await conn.sendMessage(from, { 
-            image: { url: `https://files.catbox.moe/pf9a6s.jpg` },  // Image URL
+            image: { url: require('../config').MENU_IMAGE_URL },  // Image URL
             caption: formattedCode,
             contextInfo: {
                 mentionedJid: [m.sender],

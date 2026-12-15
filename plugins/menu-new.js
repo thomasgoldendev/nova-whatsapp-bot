@@ -17,12 +17,12 @@ cmd({
         
         // Your existing menu caption
         const menuCaption = `╭━━ ⌜  *${config.BOT_NAME}* ⌟ ━━⊷❍
-┃ 👤 ʙᴏᴛ ᴏᴡɴᴇʀ: *𝐇ᴀsɪ*
+┃ 👤 ʙᴏᴛ ᴏᴡɴᴇʀ: *𝐍ᴏᴠᴀ*
 ┃ 🌍 ᴍᴏᴅᴇ: *ᴘᴜʙʟɪᴄ*
 ┃ 🔤 ᴘʀᴇғɪx: [ . ]
 ╰━━━━━━━━━━━━━━━━━━━⊷❍
 ╭─「 *𝚘𝚠𝚗𝚎𝚛* 」
-│ *𝐇ᴀsɪ*❤️‍🔥
+│ *𝐍ᴏᴠᴀ*❤️‍🔥
 ╰───────────────⊷
 
 ╭━〔  *DOWNLOAD CMD*〕━━⬣
@@ -163,7 +163,7 @@ cmd({
                 return await conn.sendMessage(
                     from,
                     {
-                        image: { url: config.MENU_IMAGE_URL || 'https://files.catbox.moe/ejufwa.jpg' },
+                        image: { url: config.MENU_IMAGE_URL },
                         caption: menuCaption,
                         contextInfo: contextInfo
                     },
@@ -508,7 +508,7 @@ cmd({
                                 await conn.sendMessage(
                                     senderID,
                                     {
-                                        image: { url: config.MENU_IMAGE_URL || 'https://files.catbox.moe/pf9a6s.jpg' },
+                                        image: { url: config.MENU_IMAGE_URL },
                                         caption: selectedMenu.content,
                                         contextInfo: contextInfo
                                     },

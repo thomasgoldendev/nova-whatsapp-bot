@@ -12,15 +12,15 @@ cmd({
     try {
 
         const ownerInfo = {
-            name: "𝐇ᴀsᴇᴇʙ 𝐑ᴀsʜɪᴅ",
-            number: "+923424283753",
-            photo: "https://files.catbox.moe/8164u3.png",
-            bio: "Developer of HASI-MD"
+            name: config.OWNER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
+            number: `+${config.OWNER_NUMBER}`,
+            photo: config.MENU_IMAGE_URL,
+            bio: "Developer of NOVA-MD"
         };
 
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
-*│♲︎︎︎ 👑 ᴄʀᴇᴀᴛᴇʀ:* ${ownerInfo.name}
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
+*│♲︎︎︎ 👑 ᴄʀᴇᴀᴛᴏʀ:* ${ownerInfo.name}
 *│♲︎︎︎ 📞 ɴᴜᴍʙᴇʀ:* ${ownerInfo.number}
 *│♲︎︎︎ 📝 ʙɪᴏ:* ${ownerInfo.bio}
 *│*
@@ -28,7 +28,7 @@ cmd({
 *│♲︎︎︎ ⚡ ᴠᴇʀsɪᴏɴ:* ${config.VERSION || "5.0.0"}
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         await conn.sendMessage(from, {
@@ -40,7 +40,7 @@ cmd({
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: '120363422510118376@newsletter',
-                    newsletterName: '𝐇ᴀsɪ 𝐌ᴅ',
+                    newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }
             }
@@ -49,12 +49,12 @@ cmd({
     } catch (err) {
         console.error("CREATOR ERROR:", err);
         reply(
-`*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣*
+`*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
 *│❌ ᴄʀᴇᴀᴛᴏʀ ᴄᴏᴍᴍᴀɴᴅ ᴇʀʀᴏʀ*
 *│⏳ Please try again later*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`
+> 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`
         ); 
     }
 });

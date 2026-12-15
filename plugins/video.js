@@ -13,12 +13,12 @@ cmd({
 async (conn, mek, m, { from, q, reply, react }) => {
     try {
         if (!q) {
-            return reply(`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+            return reply(`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Please provide a video name or link
 │📌 Example: .video Alan Walker Faded
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`);
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`);
         }
 
         await react("⏳");
@@ -33,11 +33,11 @@ async (conn, mek, m, { from, q, reply, react }) => {
             const search = await yts(q);
             if (!search.videos || !search.videos.length) {
                 await react("❌");
-                return reply(`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+                return reply(`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ No videos found for "${q}"
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`);
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`);
             }
             
             const video = search.videos[0];
@@ -59,13 +59,13 @@ async (conn, mek, m, { from, q, reply, react }) => {
         // Send info message
         await conn.sendMessage(from, {
             image: { url: thumbUrl },
-            caption: `╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+            caption: `╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │🎬 *${videoTitle || q}*
 │⬇️ Downloading video...
 │⏳ Please wait (may take 30s)
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`
         }, { quoted: mek });
 
         // Multiple API endpoints for reliability
@@ -108,12 +108,12 @@ async (conn, mek, m, { from, q, reply, react }) => {
 
         if (!downloadUrl) {
             await react("❌");
-            return reply(`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+            return reply(`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Download failed!
 │⏳ Please try again later
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`);
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`);
         }
 
         // Send video
@@ -121,12 +121,12 @@ async (conn, mek, m, { from, q, reply, react }) => {
             video: { url: downloadUrl },
             mimetype: 'video/mp4',
             fileName: `${finalTitle}.mp4`,
-            caption: `╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+            caption: `╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │✅ *Download Complete!*
 │🎬 ${finalTitle}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`
         }, { quoted: mek });
 
         await react("✅");
@@ -134,10 +134,10 @@ async (conn, mek, m, { from, q, reply, react }) => {
     } catch (e) {
         console.error("Video plugin error:", e);
         await react("❌");
-        reply(`╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣
+        reply(`╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣
 │❌ Error: ${e.message}
 ╰━━━━━━━━━━━━━━━━━━━━⬣
 
-> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ`);
+> 📌𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`);
     }
 });

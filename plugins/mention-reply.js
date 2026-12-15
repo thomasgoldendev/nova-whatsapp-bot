@@ -1,3 +1,4 @@
+const fs = require('fs');
 const config = require('../config');
 const { cmd } = require('../command');
 const axios = require('axios');
@@ -26,12 +27,14 @@ cmd({
     const botNumber = conn.user.id.split(":")[0] + '@s.whatsapp.net';
 
     if (m.mentionedJid.includes(botNumber)) {
-      const thumbnailRes = await axios.get(
-        config.MENU_IMAGE_URL || "https://files.catbox.moe/8164u3.png",
-        { responseType: 'arraybuffer' }
-      );
-
-      const thumbnailBuffer = Buffer.from(thumbnailRes.data, 'binary');
+      const imgSource = config.MENU_IMAGE_URL;
+      let thumbnailBuffer;
+      if (/^https?:\/\//i.test(imgSource)) {
+        const thumbnailRes = await axios.get(imgSource, { responseType: 'arraybuffer' });
+        thumbnailBuffer = Buffer.from(thumbnailRes.data, 'binary');
+      } else {
+        thumbnailBuffer = fs.readFileSync(imgSource);
+      }
 
       await conn.sendMessage(m.chat, {
         audio: { url: randomClip },
@@ -42,13 +45,12 @@ cmd({
           forwardingScore: 999,
           isForwarded: true,
           externalAdReply: {
-            title: config.BOT_NAME || "923424283753",
-            body: config.DESCRIPTION || "𝐇ᴀsɪ 𝐌ᴅ",
+            title: config.BOT_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
+            body: config.DESCRIPTION || "𝐍ᴏᴠᴀ 𝐌ᴅ",
             mediaType: 1,
             renderLargerThumbnail: true,
             thumbnail: thumbnailBuffer,
-            mediaUrl: "https://files.catbox.moe/8164u3.png", // Static image URL
-            sourceUrl: "https://wa.me/message/923424283753",
+            sourceUrl: `https://wa.me/${config.OWNER_NUMBER}`,
             showAdAttribution: true
           }
         }

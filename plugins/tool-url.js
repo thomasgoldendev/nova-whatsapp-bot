@@ -65,7 +65,7 @@ cmd({
       `*${mediaType} ᴜᴘʟᴏᴀᴅᴇᴅ sᴜᴄᴄᴇssғᴜʟʟʏ*\n\n` +
       `*Size:* ${formatBytes(mediaBuffer.length)}\n` +
       `*URL:* ${mediaUrl}\n\n` +
-      `> 📌 ᴘᴏᴡᴇʀ ʙʏ ᴍᴀғɪᴀ ᴀᴅᴇᴇʟ_*`
+      `> 📌 ᴘᴏᴡᴇʀ ʙʏ ɴᴏᴠᴀ ᴍᴅ_*`
     );
 
   } catch (error) {

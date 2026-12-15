@@ -18,13 +18,13 @@ async (conn, mek, m, { from }) => {
 `BEGIN:VCARD
 VERSION:3.0
 FN:${ownerName}
-ORG:ADEEL-XMD;
+ORG:NOVA-MD;
 TEL;type=CELL;type=VOICE;waid=${ownerNumber.replace('+', '')}:${ownerNumber}
 END:VCARD`;
 
         // Styled caption message
         const caption = `
-*╭━〔 🌐 𝐇ᴀsɪ 𝐌ᴅ 〕━⬣̣*
+*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣̣*
 *│👑 𝐎𝐖𝐍𝐄𝐑 𝐂𝐎𝐍𝐓𝐀𝐂𝐓*
 *│*
 *│📛 ɴᴀᴍᴇ:* ${ownerName}
@@ -32,7 +32,7 @@ END:VCARD`;
 *│💬 Tap contact to chat*
 *╰━━━━━━━━━━━━━━━━━━━━⬣*
 
-> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐇ᴀsɪ 𝐌ᴅ
+> 𝐏ᴏᴡᴇʀᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ
 `;
 
         // Send styled text

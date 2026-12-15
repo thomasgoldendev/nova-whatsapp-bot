@@ -20,7 +20,7 @@ async (conn, mek, m, { from, body }) => {
 
                     await conn.sendMessage(from, {
                         sticker: stickerBuffer,
-                        packname: 'REDZONE-MD',
+                        packname: 'NOVA-MD',
                         author: 'AUTO-STICKER'
                     }, { quoted: mek });
                 } else {

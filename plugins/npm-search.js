@@ -33,7 +33,7 @@ cmd({
 
     // Create the response message
     const message = `
-*ᴀᴅᴇᴇʟ xᴍᴅ ɴᴘᴍ sᴇᴀʀᴄʜ*
+*ɴᴏᴠᴀ ᴍᴅ ɴᴘᴍ sᴇᴀʀᴄʜ*
 *🔰 NPM PACKAGE:* ${packageName}
 *📄 DESCRIPTION:* ${description}
 *⏸️ LAST VERSION:* ${latestVersion}
