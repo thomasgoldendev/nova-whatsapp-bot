@@ -350,7 +350,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363404811118873@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: config.BOT_NAME,
                         serverMessageId: 143
                     }

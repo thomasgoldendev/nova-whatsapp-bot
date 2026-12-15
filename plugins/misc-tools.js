@@ -57,5 +57,3 @@ async (conn, mek, m, { from, reply }) => {
         reply("An error occurred while fetching the ViewOnce message.");
     }
 });
-
-// if you want use the codes give me credit on your channel and repo in this file and my all files 

@@ -44,7 +44,7 @@ CUSTOM_REACT_EMOJIS: process.env.CUSTOM_REACT_EMOJIS || "🪄,💖,💗,❤️�
 // chose custom react emojis by yourself 
 DELETE_LINKS: process.env.DELETE_LINKS || "false",
 // automatic delete links witho remove member 
-OWNER_NUMBER: process.env.OWNER_NUMBER || "923424283753",
+OWNER_NUMBER: process.env.OWNER_NUMBER || "",
 // add your bot owner number
 OWNER_NAME: process.env.OWNER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
 // add bot owner name
@@ -54,6 +54,8 @@ ALIVE_IMG: process.env.ALIVE_IMG || DEFAULT_LOGO,
 // add img for alive msg
 LIVE_MSG: process.env.LIVE_MSG || "> I'm alive *𝐍ᴏᴠᴀ 𝐌ᴅ*🔥",
 // add alive msg here 
+NEWSLETTER_JID: process.env.NEWSLETTER_JID || "",
+// optional WhatsApp channel JID for forwarded context
 READ_MESSAGE: process.env.READ_MESSAGE || "false",
 // Turn true or false for automatic read msgs
 AUTO_REACT: process.env.AUTO_REACT || "false",
@@ -76,8 +78,8 @@ AUTO_TYPING: process.env.AUTO_TYPING || "false",
 // true for automatic show typing   
 READ_CMD: process.env.READ_CMD || "false",
 // true if want mark commands as read 
-DEV: process.env.DEV || "923424283753",
-//replace with your whatsapp number        
+DEV: process.env.DEV || "",
+// optional developer whatsapp number        
 ANTI_VV: process.env.ANTI_VV || "true",
 // true for anti once view 
 AUTO_RECORDING: process.env.AUTO_RECORDING || "false"

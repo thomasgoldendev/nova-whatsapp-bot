@@ -22,7 +22,10 @@ cmd({
         }
 
         const reportedMessages = {};
-        const devNumber = "923174838990"; // Bot owner's number
+        const devNumber = config.OWNER_NUMBER;
+        if (!devNumber) {
+            return reply("Owner number is not configured.");
+        }
         const messageId = m.key.id;
 
         if (reportedMessages[messageId]) {

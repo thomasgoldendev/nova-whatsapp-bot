@@ -11,7 +11,8 @@ cmd({
 async (conn, mek, m, { from, q, reply }) => {
     try {
         if (!q) return reply("❗ Please provide a city name. Usage: .weather [city name]");
-        const apiKey = 'REDACTED_WEATHER_KEY'; 
+        const apiKey = process.env.OPENWEATHER_API_KEY || '';
+        if (!apiKey) return reply("⚠️ Weather API key is not configured (set OPENWEATHER_API_KEY).");
         const city = q;
         const url = `http://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
         const response = await axios.get(url);

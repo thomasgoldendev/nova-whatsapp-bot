@@ -11,7 +11,8 @@ const AXIOS = axios.create({
 async function fetchVideo(url) {
     try {
         // New API
-        const newApi = `https://api.nexoracle.com/downloader/yt-video2?apikey=REDACTED_API_KEY&url=${encodeURIComponent(url)}`
+        const nexKey = process.env.NEXORACLE_API_KEY || '';
+        const newApi = `https://api.nexoracle.com/downloader/yt-video2?apikey=${nexKey}&url=${encodeURIComponent(url)}`
         const newRes = await AXIOS.get(newApi)
 
         if (newRes.data?.status && newRes.data?.result?.download) {

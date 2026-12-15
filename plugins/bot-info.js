@@ -19,8 +19,7 @@ cmd({
         const text = `
 ╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 𝐈ɴғᴏ 〕━⬣
 │♲︎︎︎ 🤖 *Bot Name:* ${config.BOT_NAME}
-│♲︎︎︎ 👑 *Owner:* ${config.OWNER_NAME}
-│♲︎︎︎ 📞 *Owner No:* +${config.OWNER_NUMBER}
+│♲︎︎︎ 👑 *Owner:* ${config.OWNER_NAME}${config.OWNER_NUMBER ? `\n│♲︎︎︎ 📞 *Owner No:* +${config.OWNER_NUMBER}` : ""}
 │♲︎︎︎ 🔣 *Prefix:* ${config.PREFIX}
 │♲︎︎︎ ⚙️ *Mode:* ${config.MODE}
 │♲︎︎︎ 🔌 *Engine:* Baileys Multi-Device

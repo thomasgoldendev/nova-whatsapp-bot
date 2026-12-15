@@ -24,11 +24,9 @@ async (conn, mek, m, {
   }
 
   try {
-    // created by jawad tech 
     const response = await axios.get(`https://api.davidcyriltech.my.id/ssweb?url=${q}`);
     const screenshotUrl = response.data.screenshotUrl;
 
-    // give credit and use
     const imageMessage = {
       image: { url: screenshotUrl },
       caption: "*WEB SS DOWNLOADER*\n\n> *𝐍ᴏᴠᴀ 𝐌ᴅ*",
@@ -37,7 +35,7 @@ async (conn, mek, m, {
         forwardingScore: 999,
         isForwarded: true,
         forwardedNewsletterMessageInfo: {
-          newsletterJid: '120363422510118376@newsletter',
+          newsletterJid: require('../config').NEWSLETTER_JID,
           newsletterName: "𝐍ᴏᴠᴀ 𝐌ᴅ",
           serverMessageId: 143,
         },

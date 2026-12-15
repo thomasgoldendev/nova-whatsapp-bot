@@ -10,7 +10,8 @@ cmd({
 },
 async (conn, mek, m, { from, reply }) => {
     try {
-        const apiKey="REDACTED_NEWS_KEY";
+        const apiKey = process.env.NEWS_API_KEY || "";
+        if (!apiKey) return reply("⚠️ News API key is not configured (set NEWS_API_KEY).");
         const response = await axios.get(`https://newsapi.org/v2/top-headlines?country=us&apiKey=${apiKey}`);
         const articles = response.data.articles;
 

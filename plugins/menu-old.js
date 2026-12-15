@@ -56,7 +56,7 @@ async (conn, mek, m, { from, sender, pushname, reply }) => {
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -136,7 +136,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: "𝐍ᴏᴠᴀ 𝐌ᴅ",
                         serverMessageId: 143
                     }
@@ -202,7 +202,7 @@ async (conn, mek, m, { from, quoted, reply }) => {
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 144
                     }
@@ -285,7 +285,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -363,7 +363,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -430,7 +430,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -501,7 +501,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -553,7 +553,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -612,7 +612,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -673,7 +673,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -742,7 +742,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }
@@ -781,7 +781,6 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
 ┃◈┃• luma
 ┃◈┃• dj 
 ┃◈┃• khan
-┃◈┃• jawad
 ┃◈┃• gpt4
 ┃◈┃• bing
 ┃◈┃• imagine 
@@ -801,7 +800,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                         serverMessageId: 143
                     }

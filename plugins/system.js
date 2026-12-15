@@ -47,8 +47,7 @@ async (conn, mek, m, { from, reply }) => {
         const botInfo = {
             name: config.BOT_NAME || "NOVA-MD",
             version: config.VERSION || "5.0.0",
-            creator: "𝐍ᴏᴠᴀ-𝐌ᴅ 👑",
-            contact: "+923424283753"
+            owner: config.OWNER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ"
         };
 
         // Generate a beautiful system info message
@@ -57,7 +56,7 @@ async (conn, mek, m, { from, reply }) => {
 │
 │ *🤖 Bot Name:* ${botInfo.name}
 │ *🔖 Version:* ${botInfo.version}
-│ *👑 Creator:* ${botInfo.creator} (${botInfo.contact})
+│ *👑 Owner:* ${botInfo.owner}
 │
 │ *💻 Hostname:* ${os.hostname()}
 │ *🛠️ Platform:* ${os.platform()} (${os.arch()})
@@ -71,7 +70,7 @@ async (conn, mek, m, { from, reply }) => {
 │
 ╰─────────────────────
 
-🔧 *Bot maintained by MHMODSOFC*`;
+> 𝐏ᴏᴡᴇʀᴇᴅ 𝐁ʏ 𝐍ᴏᴠᴀ 𝐌ᴅ`;
 
         await reply(sysInfoMessage);
 

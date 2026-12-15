@@ -50,7 +50,7 @@ ${truncatedCode}
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: '120363404811118873@newsletter',
+                    newsletterJid: require('../config').NEWSLETTER_JID,
                     newsletterName: 'ᗩᗪᗴᗴᒪ-᙭ᗰᗪ',
                     serverMessageId: 143
                 }

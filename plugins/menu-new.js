@@ -151,7 +151,7 @@ cmd({
             forwardingScore: 999,
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
-                newsletterJid: '120363423571792427@newsletter',
+                newsletterJid: require('../config').NEWSLETTER_JID,
                 newsletterName: config.OWNER_NAME,
                 serverMessageId: 143
             }

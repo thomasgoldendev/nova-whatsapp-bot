@@ -63,7 +63,7 @@ async (conn, mek, m, { from, quoted, sender, reply }) => {
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: '120363404256215058@newsletter',
+                    newsletterJid: require('../config').NEWSLETTER_JID,
                     newsletterName: "𝐍𝐎𝐕𝐀-𝐌𝐃",
                     serverMessageId: 143
                 }

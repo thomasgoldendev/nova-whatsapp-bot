@@ -13,16 +13,14 @@ cmd({
 
         const ownerInfo = {
             name: config.OWNER_NAME || "𝐍ᴏᴠᴀ 𝐌ᴅ",
-            number: `+${config.OWNER_NUMBER}`,
-            photo: config.MENU_IMAGE_URL,
-            bio: "Developer of NOVA-MD"
+            number: config.OWNER_NUMBER ? `+${config.OWNER_NUMBER}` : "Not configured",
+            photo: config.MENU_IMAGE_URL
         };
 
         const caption = `
 *╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*
-*│♲︎︎︎ 👑 ᴄʀᴇᴀᴛᴏʀ:* ${ownerInfo.name}
+*│♲︎︎︎ 👑 ᴏᴡɴᴇʀ:* ${ownerInfo.name}
 *│♲︎︎︎ 📞 ɴᴜᴍʙᴇʀ:* ${ownerInfo.number}
-*│♲︎︎︎ 📝 ʙɪᴏ:* ${ownerInfo.bio}
 *│*
 *│♲︎︎︎ 🤖 ʙᴏᴛ:* ${config.BOT_NAME}
 *│♲︎︎︎ ⚡ ᴠᴇʀsɪᴏɴ:* ${config.VERSION || "5.0.0"}
@@ -39,7 +37,7 @@ cmd({
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: '120363422510118376@newsletter',
+                    newsletterJid: require('../config').NEWSLETTER_JID,
                     newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }

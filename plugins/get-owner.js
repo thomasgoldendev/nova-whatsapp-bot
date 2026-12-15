@@ -11,7 +11,13 @@ cmd({
 async (conn, mek, m, { from }) => {
     try {
         const ownerNumber = config.OWNER_NUMBER;
-        const ownerName = config.OWNER_NAME || "_ᗩᗪᗴᗴᒪ-᙭ᗰᗪ_";
+        const ownerName = config.OWNER_NAME || "NOVA-MD";
+
+        if (!ownerNumber) {
+            return await conn.sendMessage(from, {
+                text: `*╭━〔 🌐 𝐍ᴏᴠᴀ 𝐌ᴅ 〕━⬣*\n*│📛 ɴᴀᴍᴇ:* ${ownerName}\n*│ℹ️ Owner contact is not configured.*\n*╰━━━━━━━━━━━━━━━━━━━━⬣*`
+            }, { quoted: mek });
+        }
 
         // vCard
         const vcard = 

@@ -55,7 +55,7 @@ _Email will expire after 24 hours_
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363422510118376@newsletter',
+                        newsletterJid: require('../config').NEWSLETTER_JID,
                         newsletterName: 'TempMail Service',
                         serverMessageId: 101
                     }

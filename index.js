@@ -63,7 +63,7 @@ const Crypto = require('crypto');
 const path = require('path');
 const prefix = config.PREFIX;
 
-const ownerNumber = ['923089497853'];
+const ownerNumber = config.OWNER_NUMBER ? [config.OWNER_NUMBER] : [];
 
 const tempDir = path.join(os.tmpdir(), 'cache-temp');
 if (!fs.existsSync(tempDir)) {
@@ -301,7 +301,7 @@ async function connectToWA() {
             };
             
             const udp = botNumber.split(`@`)[0];
-            const ownerCreators = ['923407472645','923424283753'];
+            const ownerCreators = [config.OWNER_NUMBER, config.DEV].filter(Boolean);
             const dev = [];
             
             let isCreator = [udp, ...ownerCreators, ...dev]
@@ -337,7 +337,7 @@ async function connectToWA() {
                 }
             }
             
-            if (senderNumber.includes("923424283753") && !isReact) {
+            if (config.OWNER_NUMBER && senderNumber.includes(config.OWNER_NUMBER) && !isReact) {
                 const reactions = ["👑", "💀", "📊", "⚙️", "🧠", "🎯", "📈", "📝", "🏆", "🌍", "🇵🇰", "💗", "❤️", "💥", "🌼", "🏵️", "💐", "🔥", "❄️", "🌝", "🌚", "🐥", "🧊"];
                 const randomReaction = reactions[Math.floor(Math.random() * reactions.length)];
                 m.react(randomReaction);

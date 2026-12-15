@@ -50,7 +50,7 @@ cmd({
             mediaType: 1,
             renderLargerThumbnail: true,
             thumbnail: thumbnailBuffer,
-            sourceUrl: `https://wa.me/${config.OWNER_NUMBER}`,
+            ...(config.OWNER_NUMBER ? { sourceUrl: `https://wa.me/${config.OWNER_NUMBER}` } : {}),
             showAdAttribution: true
           }
         }

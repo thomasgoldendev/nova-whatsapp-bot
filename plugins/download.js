@@ -289,7 +289,8 @@ cmd({
 
     await conn.sendMessage(from, { react: { text: "⬇️", key: m.key } });
 
-    const apiUrl = `https://api.fgmods.xyz/api/downloader/gdrive?url=${q}&apikey=mnp3grlZ`;
+    const fgKey = process.env.FGMODS_API_KEY || '';
+    const apiUrl = `https://api.fgmods.xyz/api/downloader/gdrive?url=${q}&apikey=${fgKey}`;
     const response = await axios.get(apiUrl);
     const downloadUrl = response.data.result.downloadUrl;
 

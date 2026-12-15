@@ -52,7 +52,7 @@ ${repoData.html_url}
                 forwardingScore: 999,
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
-                    newsletterJid: '120363422510118376@newsletter',
+                    newsletterJid: require('../config').NEWSLETTER_JID,
                     newsletterName: '𝐍ᴏᴠᴀ 𝐌ᴅ',
                     serverMessageId: 143
                 }

@@ -1279,7 +1279,9 @@ cmd({
         const text3 = args.slice(2).join(" ");
 
         // Build the API URL
-        const apiUrl = `https://api.nexoracle.com/ephoto360/valorant-youtube-banner?apikey=REDACTED_API_KEY&text1=${encodeURIComponent(text1)}&text2=${encodeURIComponent(text2)}&text3=${encodeURIComponent(text3)}`;
+        const nexKey = process.env.NEXORACLE_API_KEY || '';
+        if (!nexKey) return reply("⚠️ Banner API key is not configured (set NEXORACLE_API_KEY).");
+        const apiUrl = `https://api.nexoracle.com/ephoto360/valorant-youtube-banner?apikey=${nexKey}&text1=${encodeURIComponent(text1)}&text2=${encodeURIComponent(text2)}&text3=${encodeURIComponent(text3)}`;
 
         // Fetch the logo as a buffer
         const buffer = await getBuffer(apiUrl); // Ensure this gets image data
